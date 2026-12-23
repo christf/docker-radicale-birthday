@@ -1,4 +1,4 @@
-FROM tomsquest/docker-radicale:3.9.3.1
+FROM tomsquest/docker-radicale:3.9.4.0
 
 ARG COMMIT_ID
 ENV COMMIT_ID=${COMMIT_ID}
